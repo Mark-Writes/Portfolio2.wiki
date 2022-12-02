@@ -12,7 +12,14 @@ You got this man | This is fun | You got this man !!!!!
  --- | --  | -
 | Concept | Use this!!! answering the question "What is this?" | "What is this?" |
 | Task | Use it to provide  "How to do this?" | "What is this?" |
-| Reference | Use it to providr additional information |                   "What                
+| Reference | Use it to providr additional information |                   "What 
+
+Send questions to: [jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com)   
+
+# Table of Contents
+1. [How to use Github ](#My-Topic-Title)
+2. [The start of a new career ](#my-topic-subtitle)
+            
 
 ## Heading 2
 
