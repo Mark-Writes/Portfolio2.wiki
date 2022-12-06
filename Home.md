@@ -16,6 +16,8 @@ You got this man | This is fun | You got this man !!!!!
 
 ![image](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/rufous-5111260_640.jpg)
 
+
+
 # Table of Contents
 1. [How to use Github ](#My-Topic-Title)
 2. [The start of a new career ](#my-topic-subtitle)
