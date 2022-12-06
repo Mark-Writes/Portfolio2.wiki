@@ -14,7 +14,7 @@ You got this man | This is fun | You got this man !!!!!
 | Task | Use it to provide  "How to do this?" | "What is this?" |
 | Reference | Use it to providr additional information |                   "What 
 
-Send questions to: [jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com)   
+![image](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/rufous-5111260_640.jpg)
 
 # Table of Contents
 1. [How to use Github ](#My-Topic-Title)
